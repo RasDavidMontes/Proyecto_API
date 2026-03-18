@@ -1,0 +1,40 @@
+[
+    
+    {
+        "id":"1",
+        "tittle": "Aliens",
+        "director": "James Cameron",
+        "year": "1986",
+        "raiting": "8,5"
+    },
+    {
+        "id": "2",
+        "tittle": "Freddy",
+        "director": "James",
+        "year": "1980",
+        "raiting": "9,5"
+    },
+    {
+        "id": "3",
+        "tittle": "Star Wars",
+        "director": "Camaron",
+        "year": "1900",
+        "raiting": "10"
+    },
+    {
+        "id": "4",
+        "tittle": "Matrix",
+        "director": "Thor",
+        "year": "2002",
+        "raiting": "8,5"
+    },
+    {
+        "id": "5",
+        "tittle": "Avengers",
+        "director": "Mozart",
+        "year": "2012",
+        "raiting": "9,5"
+    }
+
+]
+
